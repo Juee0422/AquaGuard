@@ -1,7 +1,6 @@
 <div align="center">
 
 # 🌊 AquaGuard AI
-### Satellite-Powered Water Quality & Harmful Algal Bloom (HAB) Early Warning System
 
 [![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
